@@ -1,0 +1,49 @@
+{
+    "name": "fiscalo/laravel-sdk",
+    "description": "Fiscalo Laravel SDK for the public Fiscalo API.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "fiscalo",
+        "sdk",
+        "laravel",
+        "php",
+        "invoicing",
+        "portugal",
+        "api"
+    ],
+    "homepage": "https://docs.fiscalo.pt/integrations/laravel",
+    "support": {
+        "docs": "https://docs.fiscalo.pt/integrations/laravel",
+        "issues": "https://github.com/fiscalo-pt/laravel-sdk/issues",
+        "source": "https://github.com/fiscalo-pt/laravel-sdk"
+    },
+    "authors": [
+        {
+            "name": "Fiscalo",
+            "email": "geral@fiscalo.pt",
+            "homepage": "https://fiscalo.pt",
+            "role": "Maintainer"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "illuminate/support": "^11.0|^12.0|^13.0",
+        "fiscalo/php-sdk": "^0.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "Fiscalo\\Laravel\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Fiscalo\\Laravel\\FiscaloServiceProvider"
+            ],
+            "aliases": {
+                "Fiscalo": "Fiscalo\\Laravel\\Facades\\Fiscalo"
+            }
+        }
+    }
+}
